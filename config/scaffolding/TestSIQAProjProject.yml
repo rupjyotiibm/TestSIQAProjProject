@@ -14,10 +14,151 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: DADA_RefDataDocTypeTests
+  version: "1.0"
   gitServerName: SIQAGitHubTestShared
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
+- name: WmSalesforceProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
+services:
+- serviceName: project.testsiqaproj.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:testSF
+  packages:
+  - name: TestSIQAProjProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.testsiqaproj.integrations:GVDAF
+  packages:
+  - name: TestSIQAProjProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: GB_1:readGlobalvariable
+  packages:
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+- serviceName: pub.globalVariable:getGlobalVariable
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
+- serviceName: project.testsiqaproj.integrations:RefDataDAF
+  packages:
+  - name: TestSIQAProjProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: DADA_RefDataDocTypeTests.refdata:PersonRefData
+  packages:
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.testsiqaproj.integrations:SimpleDAF
+  packages:
+  - name: TestSIQAProjProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: pub.date:getCurrentDate
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
 configurationVariables:
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.authorizationServerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/oauth2/authorize
   jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.authorizationHeaderPrefix
+  : Bearer
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.connectionEnabled
+  : "true"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.accessTokenRefreshURLRequest
+  : Body Query String
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.poolable
+  : "true"
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.scope
+  : offline_access api refresh_token
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.refreshToken
+  : "{AES}EQHy/XAuhQ5jza5ZKR2OX2aRG9b0kW9rPMXAkNSljzgsQVHUP6oWl21IzdJmxjTyG5/wpUEaX25O0N2KvUR4xBJAH+kkGCihHXguHLPhOkVRbsXyBebXXytmv/3IY8IJ"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.authenticationServerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth.consumerId
+  : 3MVG97L7PWbPq6Uyep76O9fpPy2_uHcvG1f.M13oVezKgr7BCIES_ekum5zVVOtSUzassuRByKdQPlSLgiA5_
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.authorizationHeaderInTokenRefresh
+  : "false"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.instanceURL
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cx.grant_type
+  : refresh_token
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.timeoutType
+  : auto
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth.consumerSecret
+  : "{AES}AicILy8RyQFZ+0UWhsR8Et2hvNk13xGJI6AFcnbCu2j287dmuXi8hSkBMsBkYj3Si2a/NtjE1J31e6P02a6nQWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..testsiqaproj..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSF.oauth.accessToken
+  : "{AES}dHW1JP6pNt3N5J6D4loNv0FAgIbNZikz91Oey6JuQfLg9nNJIUyPx5Jz/s/0X6Jky9eul8R9syVcQjEVEtwi5vdF4/7KOeLwFsLWcSpg9g13V6O1oaPTpoScEnJ8zluAky4zIB89Go9LgUhYbnbch2mK1wuN3U1rA1B0VhuZoUw="
