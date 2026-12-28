@@ -7,6 +7,11 @@ packages:
   gitUrl: https://github.com/rupjyotiibm
   gitUsername: rupjyotiibm
   gitBranch: main
+- name: DADA_GlobalVariable1
+  gitServerName: SIQAGitHubTestShared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
