@@ -1,0 +1,12 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: TestSIQAProjProject
+  gitServerName: rukaGIT
+  gitUrl: https://github.com/rupjyotiibm
+  gitUsername: rupjyotiibm
+  gitBranch: main
+configurationVariables:
+  jdbcfunc.SAPTxStore.failFastMode: false
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
